@@ -1,0 +1,56 @@
+[
+  {
+    "id": "12299d97-6636-4207-964c-38d26f0c11d4",
+    "title": "Python server with GET/POST/PATCH/DELETE API",
+    "done": true,
+    "created_at": "2026-07-29T16:28:05.524919+00:00"
+  },
+  {
+    "id": "826a5fe0-ebf8-4b6d-a365-5d8f19a22a2d",
+    "title": "HTML + CSS + JS with fetch() updates",
+    "done": true,
+    "created_at": "2026-07-29T16:28:19.567522+00:00"
+  },
+  {
+    "id": "37253032-7df6-44d5-80eb-5539eaafac08",
+    "title": "tasks persist to tasks.json across restarts",
+    "done": true,
+    "created_at": "2026-07-29T16:28:35.400942+00:00"
+  },
+  {
+    "id": "c064f347-aef9-4126-9158-3d61d1db13de",
+    "title": "empty input rejected on frontend and backend",
+    "done": true,
+    "created_at": "2026-07-29T16:28:48.216684+00:00"
+  },
+  {
+    "id": "80414541-196c-499c-8e85-57e104611b52",
+    "title": "404 for missing tasks, no crashes",
+    "done": true,
+    "created_at": "2026-07-29T16:29:00.257999+00:00"
+  },
+  {
+    "id": "2efd3146-5b63-4922-918c-bbc269620832",
+    "title": "README File",
+    "done": true,
+    "created_at": "2026-07-29T16:29:36.511421+00:00"
+  },
+  {
+    "id": "b5668818-7c2e-4c90-9293-651be34f9aec",
+    "title": "Delete confirmation dialog before removing a task",
+    "done": false,
+    "created_at": "2026-07-29T16:43:26.219319+00:00"
+  },
+  {
+    "id": "bb8c8c55-2a44-4239-8b88-604e1e2f6c9d",
+    "title": "Editing task titles inline",
+    "done": false,
+    "created_at": "2026-07-29T16:43:40.262262+00:00"
+  },
+  {
+    "id": "baabb9bd-4d17-437b-bf72-89609c80e70c",
+    "title": "Filtering/searching tasks",
+    "done": false,
+    "created_at": "2026-07-29T16:43:52.513634+00:00"
+  }
+]
